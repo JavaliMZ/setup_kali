@@ -75,11 +75,10 @@ mkdir -p $HOME/.config/alacritty
 wget -O $HOME/.config/alacritty/alacritty.toml $MAIN_URL/alacritty.toml
 
 wget -O $HOME/.config/gromit-mpx.cfg $MAIN_URL/gromit-mpx.cfg
-
-
 wget -O $HOME/.zshrc_javali $MAIN_URL/.zshrc_javali
-
 wget -O $HOME/.tmux.conf $MAIN_URL/.tmux.conf
+wget -O $HOME/.nanorc $MAIN_URL/.nanorc
+
 
 
 # Add .zshrc_javali to .zshrc

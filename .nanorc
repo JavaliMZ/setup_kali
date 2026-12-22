@@ -1,0 +1,27 @@
+# Wrap long lines on screen
+set softwrap
+
+# Show line numbers
+set linenumbers
+
+# Syntax highlighting: include all bundled definitions (nano >= 5.0)
+include /usr/share/nano/*.nanorc
+
+
+# Outras Funcionalidades:
+set guidestripe 80
+set autoindent
+set tabsize 4
+
+
+# Enable mouse support
+set mouse
+
+# Dracula Theme
+set titlecolor brightwhite,black
+set statuscolor brightmagenta,black
+set errorcolor brightwhite,red
+set keycolor brightcyan,black
+set functioncolor brightmagenta
+set numbercolor brightblack
+set selectedcolor brightwhite,magenta

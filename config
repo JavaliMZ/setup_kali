@@ -25,6 +25,7 @@ bindsym $mod+Return exec alacritty
 bindsym $mod+t exec alacritty
 bindsym $mod+e exec thunar
 bindsym $mod+g exec firefox
+bindsym Ctrl+Mod1+r exec --no-startup-id xrandr --output Virtual-1 --auto
 
 bindsym $mod+w kill
 bindsym $mod+space exec --no-startup-id rofi -show drun

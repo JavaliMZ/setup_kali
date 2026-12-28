@@ -20,6 +20,7 @@ MAIN_URL='https://raw.githubusercontent.com/JavaliMZ/setup_kali/main'
 # Install necessary packages
 packages=(
     git
+    nala
     libpcap-dev
     pipx
     i3
@@ -93,5 +94,6 @@ rm -rf $HOME/Documents/nuclei-templates-main
 mkdir -p "$HOME/.config/containers"
 echo 'unqualified-search-registries = ["docker.io"]' | sudo tee -a /etc/containers/registries.conf
 
+sudo apt autoremove
 
 echo "Setup completed successfully!"

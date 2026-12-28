@@ -25,37 +25,30 @@ packages=(
     i3
     alacritty
     picom
-    flameshot
     rofi
     python3-i3ipc
+    podman
     feh
     seclists
     golang
     fzf
-    podman
     moreutils
     jq
     xclip
     massdns
-    nmap
     netexec
     nmap
     html2text
     htop
     bat
     python3-impacket
-    wireshark
     goshs
-    gromit-mpx
     isc-dhcp-client
-    gobuster
 )
 
 sudo apt install -y "${packages[@]}"
 
 curl -sS https://starship.rs/install.sh | sh
-
-starship preset catppuccin-powerline -o ~/.config/starship.toml
 
 go install -v github.com/projectdiscovery/pdtm/cmd/pdtm@latest
 go install -v github.com/heartbeatsjp/check-tls-cert@latest
@@ -64,6 +57,7 @@ go install -v github.com/s0md3v/smap/cmd/smap@latest
 $HOME/go/bin/pdtm -ia
 
 pipx install git+https://github.com/JavaliMZ/javali_tools.git
+pipx install git+https://github.com/JavaliMZ/pylog.git
 
 # Download and setup config files
 mkdir -p $HOME/.config/i3

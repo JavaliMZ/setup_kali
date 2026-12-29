@@ -96,4 +96,26 @@ echo 'unqualified-search-registries = ["docker.io"]' | sudo tee -a /etc/containe
 
 sudo apt autoremove
 
+
+# 1. Login automático no LightDM
+sudo install -d /etc/lightdm/lightdm.conf.d
+
+sudo tee /etc/lightdm/lightdm.conf.d/50-autologin.conf >/dev/null <<'EOF'
+[Seat:*]
+autologin-user=kali
+autologin-user-timeout=0
+EOF
+
+# 2. Desativar screensaver e bloqueio
+xfconf-query -c xfce4-screensaver -p /saver/enabled --create -t bool -s false
+xfconf-query -c xfce4-screensaver -p /lock/enabled --create -t bool -s false
+
+# 3. Desativar suspensão e hibernação por inatividade (alimentação AC)
+xfconf-query -c xfce4-power-manager -p /xfce4-power-manager/inactivity-on-ac --create -t int -s 0
+xfconf-query -c xfce4-power-manager -p /xfce4-power-manager/inactivity-sleep-mode-on-ac --create -t int -s 0
+
+# 4. Impedir que o ecrã se desligue
+xfconf-query -c xfce4-power-manager -p /xfce4-power-manager/dpms-enabled --create -t bool -s false
+xfconf-query -c xfce4-power-manager -p /xfce4-power-manager/blank-on-ac --create -t int -s 0
+
 echo "Setup completed successfully!"
